@@ -10,7 +10,7 @@
 [![Localize & Retrain](https://img.shields.io/badge/Colab-Localize_%26_Retrain_(5_min)-orange.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/localize_and_finetune.ipynb)
 
 ### Try It in 1 Click (Zero GPU, Zero PyTorch)
-- **Live Head-to-Head on *Your* Data (Speed, Size & Accuracy vs `piiranha-v1`):** [![Compare on Your Data](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/compare_on_your_data.ipynb) (`notebooks/compare_on_your_data.ipynb`)
+- **Benchmark on My Data (Live CPU Speed, Size & Accuracy vs `piiranha-v1`):** [![Benchmark on My Data](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/benchmark_my_data.ipynb) (`notebooks/benchmark_my_data.ipynb`)
 - **Interactive Explorer Space (Browser, Zero Setup):** [`Astera-Labs/astera-pii-redactor-eu-demo`](https://huggingface.co/spaces/Astera-Labs/astera-pii-redactor-eu-demo)
 - **Interactive CPU Quickstart & Pseudonymization Demo:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/quickstart_cpu.ipynb) (`notebooks/quickstart_cpu.ipynb`)
 - **5-Minute Localize & Retrain to Your Country/Company:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/localize_and_finetune.ipynb) (`notebooks/localize_and_finetune.ipynb`)
