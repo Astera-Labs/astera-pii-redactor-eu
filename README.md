@@ -4,11 +4,13 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Astera--Labs-yellow.svg)](https://huggingface.co/Astera-Labs)
+[![Interactive Explorer](https://img.shields.io/badge/HF_Space-Interactive_Explorer-emerald.svg)](https://huggingface.co/spaces/Astera-Labs/astera-pii-redactor-eu-demo)
 [![Compliance](https://img.shields.io/badge/Compliance-GDPR%20%7C%20HIPAA%20%7C%20PCI--DSS-green.svg)](#enterprise-compliance-bundle)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/quickstart_cpu.ipynb)
 [![Localize & Retrain](https://img.shields.io/badge/Colab-Localize_%26_Retrain_(5_min)-orange.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/localize_and_finetune.ipynb)
 
 ### Try It in 1 Click (Zero GPU, Zero PyTorch)
+- **Interactive Explorer Space (Browser, Zero Setup):** [`Astera-Labs/astera-pii-redactor-eu-demo`](https://huggingface.co/spaces/Astera-Labs/astera-pii-redactor-eu-demo)
 - **Interactive CPU Quickstart & Pseudonymization Demo:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/quickstart_cpu.ipynb) (`notebooks/quickstart_cpu.ipynb`)
 - **5-Minute Localize & Retrain to Your Country/Company:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Astera-Labs/astera-pii-redactor-eu/blob/main/notebooks/localize_and_finetune.ipynb) (`notebooks/localize_and_finetune.ipynb`)
 - **CLI Custom Fine-Tune & ONNX Export Script:** [`scripts/finetune_custom_pii.py`](scripts/finetune_custom_pii.py)
